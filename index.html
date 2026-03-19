@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Azure Document Intelligence</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🧊 3D CUBES -->
+<div class="cube-container">
+    <div class="cube"></div>
+    <div class="cube"></div>
+    <div class="cube"></div>
+</div>
+
+<div class="container">
+    <h1>📄 Azure Document Intelligence</h1>
+    <p class="subtitle">Futuristic AI Document Scanner</p>
+
+    <div class="card">
+
+        <input type="file" id="fileInput" hidden>
+
+        <div class="btn-group">
+            <button onclick="uploadFile()">📁 Upload</button>
+            <button onclick="startCamera()">📷 Camera</button>
+            <button onclick="stopCamera()">⛔ Stop</button>
+        </div>
+
+        <!-- CAMERA AREA -->
+        <div class="video-wrapper">
+            <video id="video" autoplay playsinline></video>
+            <img id="preview">
+
+            <!-- CAPTURE BUTTON -->
+            <button id="captureBtn">●</button>
+        </div>
+
+        <canvas id="canvas" style="display:none;"></canvas>
+
+        <!-- OUTPUT -->
+        <div id="output">
+            <h3>🧠 AI Document Insights</h3>
+            <div id="resultText">Scan or upload a document...</div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+<script>
+document.getElementById("captureBtn").onclick = captureImage;
+</script>
+
+</body>
+</html>
